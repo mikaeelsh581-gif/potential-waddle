@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/aquatify-core",
+    "crates/aquatify-cli",
+    "crates/aquatify-app",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+authors = ["Mikaeel2114"]
+license = "MIT"
+description = "Aquatify - Rust-powered Spotify customizer, theme studio, and auto-launch companion"
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+anyhow = "1.0"
+thiserror = "2.0"
+zip = "2.2"
+walkdir = "2.5"
+regex = "1.11"
+dirs = "5.0"
+chrono = "0.4"
+sysinfo = "0.33"

@@ -1,0 +1,15 @@
+[package]
+name = "aquatify-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "aquatify"
+path = "src/main.rs"
+
+[dependencies]
+aquatify-core = { path = "../aquatify-core" }
+anyhow.workspace = true
+clap = { version = "4.5", features = ["derive"] }
